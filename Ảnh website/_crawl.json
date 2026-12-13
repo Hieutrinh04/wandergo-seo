@@ -1,0 +1,602 @@
+{
+ "crawled": 60,
+ "html": 49,
+ "indexable": 45,
+ "codes_detail": {
+  "200": 60
+ },
+ "non2xx": {},
+ "https": 60,
+ "http": 0,
+ "internal_links_total": 2836,
+ "external_links_total": 1,
+ "external_domains": [
+  [
+   "vi.wikipedia.org",
+   1
+  ]
+ ],
+ "orphans": [],
+ "url_issues": {
+  "over115": [],
+  "upper": [],
+  "underscore": [],
+  "params": []
+ },
+ "title": {
+  "missing": [],
+  "duplicate": [],
+  "over60": [],
+  "below30": []
+ },
+ "meta": {
+  "missing": [],
+  "duplicate": [],
+  "over155": [],
+  "below70": []
+ },
+ "h1": {
+  "missing": [],
+  "multiple": [],
+  "duplicate": [],
+  "over70": [
+   [
+    "https://wandergo.shop/checklist-do-cam-trai/",
+    71
+   ],
+   [
+    "https://wandergo.shop/kinh-nghiem-cam-trai-son-tra/",
+    71
+   ]
+  ]
+ },
+ "images": {
+  "total": 52,
+  "over100kb": [],
+  "missing_alt": [
+   "https://secure.gravatar.com/avatar/1852915f2054cf718da7ba400da51b29342f9f238914a64ace9f7fd60e6ee574?s=120&d=mm&r=g"
+  ],
+  "alt_over100": []
+ },
+ "pages": {
+  "https://wandergo.shop/": {
+   "title": "Thuê đồ cắm trại & tour dã ngoại Đà Nẵng giá rẻ | WanderGo",
+   "meta": "WanderGo cho thuê lều, bàn ghế, bếp nướng BBQ, combo picnic và tour cắm trại Sơn Trà, Đèo Hải Vân, Hồ Hòa Trung tại Đà Nẵng. Giao tận nơi, giá tốt.",
+   "h1": [
+    "Thuê đồ cắm trại & tour dã ngoại trọn gói tại Đà Nẵng"
+   ],
+   "canon": "https://wandergo.shop/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 82,
+   "external": 0
+  },
+  "https://wandergo.shop/checklist-do-cam-trai/": {
+   "title": "Checklist đồ cắm trại đầy đủ cho người mới | WanderGo",
+   "meta": "Checklist đồ cắm trại chi tiết cho người mới: lều, đồ ngủ, nấu nướng, y tế, chiếu sáng và mẹo đóng gói gọn nhẹ cho chuyến cắm trại ở Đà Nẵng.",
+   "h1": [
+    "Checklist đồ cắm trại đầy đủ cho người mới: chuẩn bị gì để không thiếu?"
+   ],
+   "canon": "https://wandergo.shop/checklist-do-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 55,
+   "external": 0
+  },
+  "https://wandergo.shop/kinh-nghiem-cam-trai-son-tra/": {
+   "title": "Kinh nghiệm cắm trại Sơn Trà: thời điểm, lịch trình, lưu ý",
+   "meta": "Kinh nghiệm cắm trại Sơn Trà Đà Nẵng: thời điểm đẹp, cách di chuyển, chuẩn bị đồ, lưu ý an toàn và bảo vệ thiên nhiên khi cắm trại trên bán đảo.",
+   "h1": [
+    "Kinh nghiệm cắm trại Sơn Trà: thời điểm, lịch trình và lưu ý quan trọng"
+   ],
+   "canon": "https://wandergo.shop/kinh-nghiem-cam-trai-son-tra/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 67,
+   "external": 1
+  },
+  "https://wandergo.shop/dia-diem-cam-trai-da-nang/": {
+   "title": "5 địa điểm cắm trại Đà Nẵng đẹp, dễ đi cuối tuần | WanderGo",
+   "meta": "Gợi ý 5 địa điểm cắm trại Đà Nẵng đẹp và dễ đi: bán đảo Sơn Trà, hồ Hòa Trung, đèo Hải Vân, suối Lương, làng Nam Yên – kèm mẹo chọn chỗ dựng trại.",
+   "h1": [
+    "5 địa điểm cắm trại Đà Nẵng đẹp, dễ đi cho cuối tuần"
+   ],
+   "canon": "https://wandergo.shop/dia-diem-cam-trai-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 55,
+   "external": 0
+  },
+  "https://wandergo.shop/thue-leu-cam-trai-da-nang/": {
+   "title": "Thuê lều cắm trại Đà Nẵng: bảng giá và kinh nghiệm chọn lều",
+   "meta": "Thuê lều cắm trại Đà Nẵng giá từ 150.000đ/ngày: bảng giá lều 2, 4, 6 người, kinh nghiệm chọn lều chống nước, thủ tục thuê và cách giữ lều sạch, bền.",
+   "h1": [
+    "Thuê lều cắm trại Đà Nẵng: bảng giá mới nhất và kinh nghiệm chọn lều"
+   ],
+   "canon": "https://wandergo.shop/thue-leu-cam-trai-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 65,
+   "external": 0
+  },
+  "https://wandergo.shop/gia-thue-leu-cam-trai/": {
+   "title": "Giá thuê lều cắm trại bao nhiêu? So sánh lều 2, 4, 6 người",
+   "meta": "Giá thuê lều cắm trại bao nhiêu một ngày? So sánh lều 2, 4, 6 người về sức chứa, trọng lượng, chi phí và gợi ý chọn lều tiết kiệm cho từng kiểu nhóm.",
+   "h1": [
+    "Giá thuê lều cắm trại bao nhiêu? So sánh lều 2, 4, 6 người"
+   ],
+   "canon": "https://wandergo.shop/gia-thue-leu-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 61,
+   "external": 0
+  },
+  "https://wandergo.shop/thue-do-cam-trai-da-nang/": {
+   "title": "Thuê đồ cắm trại Đà Nẵng trọn bộ cho nhóm 4 – 6 người",
+   "meta": "Thuê đồ cắm trại Đà Nẵng trọn bộ: lều, bàn ghế, bếp nướng, đèn, túi ngủ cho nhóm 4 – 6 người. Danh sách đồ cần thuê, chi phí tham khảo và cách đặt nhanh.",
+   "h1": [
+    "Thuê đồ cắm trại Đà Nẵng trọn bộ cho nhóm 4 – 6 người"
+   ],
+   "canon": "https://wandergo.shop/thue-do-cam-trai-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 61,
+   "external": 0
+  },
+  "https://wandergo.shop/thue-tui-ngu-da-nang/": {
+   "title": "Có nên thuê túi ngủ? Kinh nghiệm thuê túi ngủ Đà Nẵng",
+   "meta": "Có nên thuê túi ngủ khi cắm trại ở Đà Nẵng? Khi nào cần túi ngủ, cách chọn túi ngủ theo nhiệt độ, lưu ý vệ sinh khi thuê và các lựa chọn thay thế.",
+   "h1": [
+    "Có nên thuê túi ngủ khi cắm trại? Kinh nghiệm thuê túi ngủ tại Đà Nẵng"
+   ],
+   "canon": "https://wandergo.shop/thue-tui-ngu-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 59,
+   "external": 0
+  },
+  "https://wandergo.shop/bai-cam-trai-son-tra/": {
+   "title": "Bãi cắm trại Sơn Trà: bãi biển hoang sơ và kinh nghiệm",
+   "meta": "Gợi ý bãi cắm trại Sơn Trà ven biển: Bãi Bắc, Bãi Rạng, Bãi Bụt, cách chọn chỗ dựng trại, lưu ý thủy triều, gió biển và bảo vệ thiên nhiên.",
+   "h1": [
+    "Bãi cắm trại Sơn Trà: gợi ý bãi biển hoang sơ và kinh nghiệm dựng trại"
+   ],
+   "canon": "https://wandergo.shop/bai-cam-trai-son-tra/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 61,
+   "external": 0
+  },
+  "https://wandergo.shop/dinh-ban-co-son-tra/": {
+   "title": "Đỉnh Bàn Cờ Sơn Trà: kinh nghiệm săn bình minh, cắm trại",
+   "meta": "Đỉnh Bàn Cờ Sơn Trà ở đâu, đường đi thế nào, mấy giờ lên để săn bình minh? Kinh nghiệm chuẩn bị, lưu ý an toàn đường đèo và gợi ý cắm trại gần đỉnh Bàn Cờ.",
+   "h1": [
+    "Đỉnh Bàn Cờ Sơn Trà: kinh nghiệm săn bình minh và cắm trại"
+   ],
+   "canon": "https://wandergo.shop/dinh-ban-co-son-tra/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 57,
+   "external": 0
+  },
+  "https://wandergo.shop/tour-son-tra-1-ngay/": {
+   "title": "Tour Sơn Trà 1 ngày: lịch trình gợi ý cho nhóm bạn",
+   "meta": "Lịch trình tour Sơn Trà 1 ngày cho nhóm bạn: chùa Linh Ứng, đỉnh Bàn Cờ, bãi biển, cắm trại và BBQ hoàng hôn, kèm chi phí và kinh nghiệm tự túc.",
+   "h1": [
+    "Tour Sơn Trà 1 ngày: lịch trình gợi ý cho nhóm bạn"
+   ],
+   "canon": "https://wandergo.shop/tour-son-tra-1-ngay/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 62,
+   "external": 0
+  },
+  "https://wandergo.shop/cam-trai-ho-hoa-trung/": {
+   "title": "Cắm trại hồ Hòa Trung: đường đi, chi phí, kinh nghiệm",
+   "meta": "Kinh nghiệm cắm trại hồ Hòa Trung Đà Nẵng: đường đi, thời điểm đẹp, chi phí, đồ cần mang, chèo SUP, BBQ và lưu ý an toàn khi cắm trại ven hồ.",
+   "h1": [
+    "Cắm trại hồ Hòa Trung: đường đi, chi phí và kinh nghiệm"
+   ],
+   "canon": "https://wandergo.shop/cam-trai-ho-hoa-trung/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 60,
+   "external": 0
+  },
+  "https://wandergo.shop/glamping-da-nang/": {
+   "title": "Glamping Đà Nẵng là gì? Gợi ý trải nghiệm glamping đẹp",
+   "meta": "Glamping Đà Nẵng là gì, khác cắm trại thường thế nào? Gợi ý không gian glamping ven hồ, trên đồi, chi phí và cách tự tổ chức cho nhóm bạn.",
+   "h1": [
+    "Glamping Đà Nẵng là gì? Gợi ý trải nghiệm glamping đẹp"
+   ],
+   "canon": "https://wandergo.shop/glamping-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 62,
+   "external": 0
+  },
+  "https://wandergo.shop/cheo-sup-da-nang/": {
+   "title": "Chèo SUP Đà Nẵng: địa điểm, giá thuê, lưu ý an toàn",
+   "meta": "Chèo SUP Đà Nẵng ở đâu đẹp? Gợi ý chèo SUP trên biển, sông Hàn, hồ Hòa Trung, giá thuê tham khảo, kỹ thuật cơ bản cho người mới và lưu ý an toàn khi chèo.",
+   "h1": [
+    "Chèo SUP Đà Nẵng: địa điểm, giá thuê và lưu ý an toàn"
+   ],
+   "canon": "https://wandergo.shop/cheo-sup-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 58,
+   "external": 0
+  },
+  "https://wandergo.shop/trekking-deo-hai-van/": {
+   "title": "Trekking đèo Hải Vân cho người mới: cung đường, kinh nghiệm",
+   "meta": "Kinh nghiệm trekking đèo Hải Vân cho người mới: cung đường, độ khó, thời gian, đồ cần chuẩn bị, lưu ý an toàn và tour có hướng dẫn viên.",
+   "h1": [
+    "Trekking đèo Hải Vân cho người mới: cung đường và kinh nghiệm"
+   ],
+   "canon": "https://wandergo.shop/trekking-deo-hai-van/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 59,
+   "external": 0
+  },
+  "https://wandergo.shop/trekking-da-nang/": {
+   "title": "Trekking Đà Nẵng: 5 cung đường đẹp nên thử một lần",
+   "meta": "Trekking Đà Nẵng có những cung đường nào đẹp? Gợi ý 5 cung đường: Hải Vân, Sơn Trà, Bà Nà – Núi Chúa, Hòa Bắc, Ngũ Hành Sơn kèm độ khó và kinh nghiệm.",
+   "h1": [
+    "Trekking Đà Nẵng: 5 cung đường đẹp nên thử một lần"
+   ],
+   "canon": "https://wandergo.shop/trekking-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 60,
+   "external": 0
+  },
+  "https://wandergo.shop/kinh-nghiem-trekking-cho-nguoi-moi/": {
+   "title": "Kinh nghiệm trekking cho người mới bắt đầu từ A đến Z",
+   "meta": "Kinh nghiệm trekking cho người mới: chọn cung đường, luyện thể lực, chọn giày, sắp ba lô, kỹ thuật đi dốc, an toàn và không để lại dấu vết.",
+   "h1": [
+    "Kinh nghiệm trekking cho người mới bắt đầu"
+   ],
+   "canon": "https://wandergo.shop/kinh-nghiem-trekking-cho-nguoi-moi/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 61,
+   "external": 0
+  },
+  "https://wandergo.shop/hai-van-quan/": {
+   "title": "Hải Vân Quan: lịch sử, đường đi và điểm check-in đẹp",
+   "meta": "Hải Vân Quan nằm trên đỉnh đèo Hải Vân, được xây dựng năm 1826. Tìm hiểu lịch sử, kiến trúc, đường đi từ Đà Nẵng, góc check-in đẹp và lưu ý khi tham quan.",
+   "h1": [
+    "Hải Vân Quan: lịch sử, đường đi và điểm check-in"
+   ],
+   "canon": "https://wandergo.shop/hai-van-quan/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 58,
+   "external": 0
+  },
+  "https://wandergo.shop/cach-dung-leu-cam-trai/": {
+   "title": "Cách dựng lều cắm trại nhanh, chắc chắn trong 10 phút",
+   "meta": "Hướng dẫn cách dựng lều cắm trại từng bước cho người mới: chọn vị trí, trải bạt, lắp khung, cắm cọc, căng dây gió và gấp lều gọn gàng.",
+   "h1": [
+    "Cách dựng lều cắm trại nhanh, chắc chắn chỉ trong 10 phút"
+   ],
+   "canon": "https://wandergo.shop/cach-dung-leu-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 58,
+   "external": 0
+  },
+  "https://wandergo.shop/cam-trai-mua-mua/": {
+   "title": "Cắm trại mùa mưa cần chuẩn bị gì để an toàn? | WanderGo",
+   "meta": "Cắm trại mùa mưa cần chuẩn bị gì? Cách chọn địa điểm, lều chống nước, giữ đồ khô, dựng trại khi mưa và dấu hiệu nguy hiểm cần rời đi.",
+   "h1": [
+    "Cắm trại mùa mưa cần chuẩn bị gì để an toàn?"
+   ],
+   "canon": "https://wandergo.shop/cam-trai-mua-mua/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 57,
+   "external": 0
+  },
+  "https://wandergo.shop/cach-chon-leu-cam-trai/": {
+   "title": "Cách chọn lều cắm trại phù hợp số người và địa hình",
+   "meta": "Cách chọn lều cắm trại đúng theo số người, kiểu lều, chất liệu, khả năng chống nước và địa hình biển, núi, hồ; nên mua hay nên thuê?",
+   "h1": [
+    "Cách chọn lều cắm trại phù hợp số người và địa hình"
+   ],
+   "canon": "https://wandergo.shop/cach-chon-leu-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 63,
+   "external": 0
+  },
+  "https://wandergo.shop/team-building-da-nang/": {
+   "title": "Team building ngoài trời Đà Nẵng: ý tưởng và chi phí",
+   "meta": "Tổ chức team building ngoài trời Đà Nẵng: gợi ý địa điểm, 8 ý tưởng trò chơi, kịch bản 1 ngày, chi phí tham khảo cho công ty, lớp học.",
+   "h1": [
+    "Team building ngoài trời Đà Nẵng: ý tưởng và chi phí"
+   ],
+   "canon": "https://wandergo.shop/team-building-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 58,
+   "external": 0
+  },
+  "https://wandergo.shop/thuc-don-bbq-cam-trai/": {
+   "title": "Thực đơn BBQ cắm trại đơn giản, ngon cho nhóm bạn | WanderGo",
+   "meta": "Thực đơn BBQ cắm trại đơn giản cho nhóm 4 – 6 người: món nướng, rau củ, nước chấm, cách ướp, bảo quản thịt và mẹo nhóm than nhanh.",
+   "h1": [
+    "Thực đơn BBQ cắm trại đơn giản, ngon cho nhóm bạn"
+   ],
+   "canon": "https://wandergo.shop/thuc-don-bbq-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 60,
+   "external": 0
+  },
+  "https://wandergo.shop/to-chuc-sinh-nhat-ngoai-troi/": {
+   "title": "Tổ chức sinh nhật ngoài trời: ý tưởng trang trí, địa điểm",
+   "meta": "Cách tổ chức sinh nhật ngoài trời đáng nhớ: chọn địa điểm ở Đà Nẵng, 6 ý tưởng trang trí picnic, glamping, đồ cần chuẩn bị, kịch bản và chi phí tham khảo.",
+   "h1": [
+    "Tổ chức sinh nhật ngoài trời: ý tưởng trang trí và địa điểm"
+   ],
+   "canon": "https://wandergo.shop/to-chuc-sinh-nhat-ngoai-troi/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 57,
+   "external": 0
+  },
+  "https://wandergo.shop/picnic-da-nang/": {
+   "title": "Picnic Đà Nẵng: địa điểm đẹp và đồ cần chuẩn bị | WanderGo",
+   "meta": "Gợi ý địa điểm picnic Đà Nẵng cho gia đình, nhóm bạn: biển, hồ, đồi cỏ, công viên; đồ cần chuẩn bị, món ăn dễ mang và mẹo chụp ảnh đẹp.",
+   "h1": [
+    "Picnic Đà Nẵng: địa điểm đẹp và đồ cần chuẩn bị"
+   ],
+   "canon": "https://wandergo.shop/picnic-da-nang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 62,
+   "external": 0
+  },
+  "https://wandergo.shop/gioi-thieu/": {
+   "title": "Giới thiệu WanderGo - Dịch vụ cắm trại Đà Nẵng",
+   "meta": "WanderGo là thương hiệu cho thuê đồ cắm trại và tổ chức tour dã ngoại tại Đà Nẵng dành cho giới trẻ, gia đình và doanh nghiệp.",
+   "h1": [
+    "WanderGo – Explore More"
+   ],
+   "canon": "https://wandergo.shop/gioi-thieu/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 40,
+   "external": 0
+  },
+  "https://wandergo.shop/lien-he/": {
+   "title": "Liên hệ thuê đồ cắm trại Đà Nẵng | WanderGo",
+   "meta": "Liên hệ WanderGo để đặt thuê lều, đồ picnic hoặc tour cắm trại tại Đà Nẵng. Tư vấn nhanh, báo giá trong ngày.",
+   "h1": [
+    "Liên hệ WanderGo"
+   ],
+   "canon": "https://wandergo.shop/lien-he/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 38,
+   "external": 0
+  },
+  "https://wandergo.shop/tin-tuc/": {
+   "title": "Tin tức & cẩm nang cắm trại Đà Nẵng | WanderGo",
+   "meta": "Cẩm nang cắm trại Đà Nẵng từ WanderGo: kinh nghiệm cắm trại Sơn Trà, Hòa Trung, địa điểm đẹp, checklist đồ cần mang và mẹo dã ngoại an toàn.",
+   "h1": [
+    "Tin tức"
+   ],
+   "canon": "https://wandergo.shop/tin-tuc/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 86,
+   "external": 0
+  },
+  "https://wandergo.shop/gio-hang/": {
+   "title": "Giỏ hàng - WanderGo",
+   "meta": null,
+   "h1": [
+    "Giỏ hàng"
+   ],
+   "canon": null,
+   "robots": "noindex, follow",
+   "internal": 39,
+   "external": 0
+  },
+  "https://wandergo.shop/cua-hang/": {
+   "title": "Cửa hàng thuê đồ cắm trại & tour Đà Nẵng | WanderGo",
+   "meta": "Xem bảng giá thuê lều, bàn ghế, bếp nướng BBQ, combo picnic và các tour cắm trại tại Đà Nẵng. Đặt online nhanh, giao tận nơi, giá minh bạch tại WanderGo.",
+   "h1": [
+    "Cửa hàng"
+   ],
+   "canon": "https://wandergo.shop/cua-hang/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 71,
+   "external": 0
+  },
+  "https://wandergo.shop/tai-khoan/": {
+   "title": "Tài khoản - WanderGo",
+   "meta": null,
+   "h1": [
+    "Tài khoản"
+   ],
+   "canon": null,
+   "robots": "noindex, follow",
+   "internal": 39,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/leu-cam-trai-4-nguoi/": {
+   "title": "Lều cắm trại 4 người chống nước - WanderGo",
+   "meta": "Lều cắm trại 4 người chống nước tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Lều cắm trại 4 người chống nước"
+   ],
+   "canon": "https://wandergo.shop/san-pham/leu-cam-trai-4-nguoi/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 47,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/bo-ban-ghe-gap-da-ngoai/": {
+   "title": "Bộ bàn ghế gấp dã ngoại - WanderGo",
+   "meta": "Bộ bàn ghế gấp dã ngoại tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Bộ bàn ghế gấp dã ngoại"
+   ],
+   "canon": "https://wandergo.shop/san-pham/bo-ban-ghe-gap-da-ngoai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 46,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/bep-nuong-than-bbq/": {
+   "title": "Bếp nướng than BBQ ngoài trời - WanderGo",
+   "meta": "Bếp nướng than BBQ ngoài trời tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Bếp nướng than BBQ ngoài trời"
+   ],
+   "canon": "https://wandergo.shop/san-pham/bep-nuong-than-bbq/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 46,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/combo-picnic-gia-dinh/": {
+   "title": "Combo picnic gia đình - WanderGo",
+   "meta": "Combo picnic gia đình tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Combo picnic gia đình"
+   ],
+   "canon": "https://wandergo.shop/san-pham/combo-picnic-gia-dinh/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 46,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/tour-camping-son-tra-1-ngay/": {
+   "title": "Tour Camping Sơn Trà 1 ngày - WanderGo",
+   "meta": "Tour Camping Sơn Trà 1 ngày tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Tour Camping Sơn Trà 1 ngày"
+   ],
+   "canon": "https://wandergo.shop/san-pham/tour-camping-son-tra-1-ngay/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 55,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/tour-trekking-deo-hai-van/": {
+   "title": "Tour Trekking đèo Hải Vân 1 ngày - WanderGo",
+   "meta": "Tour Trekking đèo Hải Vân 1 ngày tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Tour Trekking đèo Hải Vân 1 ngày"
+   ],
+   "canon": "https://wandergo.shop/san-pham/tour-trekking-deo-hai-van/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 54,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/tour-cam-trai-ho-hoa-trung/": {
+   "title": "Tour cắm trại hồ Hòa Trung 2 ngày 1 đêm - WanderGo",
+   "meta": "Tour cắm trại hồ Hòa Trung 2 ngày 1 đêm tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Tour cắm trại hồ Hòa Trung 2 ngày 1 đêm"
+   ],
+   "canon": "https://wandergo.shop/san-pham/tour-cam-trai-ho-hoa-trung/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 54,
+   "external": 0
+  },
+  "https://wandergo.shop/san-pham/goi-su-kien-da-ngoai/": {
+   "title": "Gói sự kiện dã ngoại team building - WanderGo",
+   "meta": "Gói sự kiện dã ngoại team building tại WanderGo: giá rõ ràng, giao nhận tận nơi ở Đà Nẵng, hỗ trợ dựng lều và tư vấn lịch trình. Đặt ngay hôm nay.",
+   "h1": [
+    "Gói sự kiện dã ngoại team building"
+   ],
+   "canon": "https://wandergo.shop/san-pham/goi-su-kien-da-ngoai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 47,
+   "external": 0
+  },
+  "https://wandergo.shop/category/kinh-nghiem-cam-trai/": {
+   "title": "Kinh nghiệm cắm trại Đà Nẵng cho người mới | WanderGo",
+   "meta": "Kinh nghiệm cắm trại Đà Nẵng cho người mới: chọn địa điểm, thời điểm, chuẩn bị đồ, lưu ý an toàn và lịch trình gợi ý từ WanderGo.",
+   "h1": [
+    "Kinh nghiệm cắm trại"
+   ],
+   "canon": "https://wandergo.shop/category/kinh-nghiem-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 90,
+   "external": 0
+  },
+  "https://wandergo.shop/category/dia-diem-cam-trai/": {
+   "title": "Địa điểm cắm trại Đà Nẵng đẹp, dễ đi | WanderGo",
+   "meta": "Gợi ý các địa điểm cắm trại đẹp tại Đà Nẵng và lân cận: Sơn Trà, hồ Hòa Trung, đèo Hải Vân… kèm đường đi, chi phí và kinh nghiệm thực tế.",
+   "h1": [
+    "Địa điểm cắm trại"
+   ],
+   "canon": "https://wandergo.shop/category/dia-diem-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 82,
+   "external": 0
+  },
+  "https://wandergo.shop/danh-muc-san-pham/thue-leu-trai/": {
+   "title": "Cho thuê lều cắm trại Đà Nẵng giá rẻ | WanderGo",
+   "meta": "Cho thuê lều cắm trại 2 – 6 người tại Đà Nẵng: lều chống nước, sạch sẽ, giao và dựng lều tận nơi. Giá thuê minh bạch, đặt online nhanh tại WanderGo.",
+   "h1": [
+    "Cho thuê lều trại"
+   ],
+   "canon": "https://wandergo.shop/danh-muc-san-pham/thue-leu-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 43,
+   "external": 0
+  },
+  "https://wandergo.shop/danh-muc-san-pham/thue-ban-ghe-da-ngoai/": {
+   "title": "Cho thuê bàn ghế dã ngoại Đà Nẵng | WanderGo",
+   "meta": "Cho thuê bộ bàn ghế gấp dã ngoại tại Đà Nẵng cho picnic, cắm trại, BBQ. Gọn nhẹ, chắc chắn, giao tận nơi trong nội thành. Đặt thuê nhanh tại WanderGo.",
+   "h1": [
+    "Cho thuê bàn ghế dã ngoại"
+   ],
+   "canon": "https://wandergo.shop/danh-muc-san-pham/thue-ban-ghe-da-ngoai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 43,
+   "external": 0
+  },
+  "https://wandergo.shop/danh-muc-san-pham/thue-bep-nuong-bbq/": {
+   "title": "Cho thuê bếp nướng BBQ Đà Nẵng | WanderGo",
+   "meta": "Cho thuê bếp nướng than BBQ ngoài trời tại Đà Nẵng kèm vỉ, kẹp, than. Phù hợp cắm trại, picnic, tiệc nhóm. Giá thuê rõ ràng, giao tận nơi.",
+   "h1": [
+    "Cho thuê bếp nướng BBQ"
+   ],
+   "canon": "https://wandergo.shop/danh-muc-san-pham/thue-bep-nuong-bbq/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 43,
+   "external": 0
+  },
+  "https://wandergo.shop/danh-muc-san-pham/combo-picnic/": {
+   "title": "Combo picnic Đà Nẵng trọn gói | WanderGo",
+   "meta": "Combo picnic gia đình tại Đà Nẵng: thảm, bàn ghế, giỏ picnic, đồ trang trí – giao và setup tận nơi. Chọn combo phù hợp, đặt online tại WanderGo.",
+   "h1": [
+    "Combo picnic"
+   ],
+   "canon": "https://wandergo.shop/danh-muc-san-pham/combo-picnic/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 43,
+   "external": 0
+  },
+  "https://wandergo.shop/danh-muc-san-pham/tour-cam-trai/": {
+   "title": "Tour cắm trại Đà Nẵng: Sơn Trà, Hòa Trung | WanderGo",
+   "meta": "Tour cắm trại, trekking trọn gói tại Đà Nẵng: Sơn Trà 1 ngày, đèo Hải Vân, hồ Hòa Trung 2 ngày 1 đêm. Có lều, BBQ, người hỗ trợ. Đặt tour tại WanderGo.",
+   "h1": [
+    "Tour cắm trại"
+   ],
+   "canon": "https://wandergo.shop/danh-muc-san-pham/tour-cam-trai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 51,
+   "external": 0
+  },
+  "https://wandergo.shop/danh-muc-san-pham/su-kien-da-ngoai/": {
+   "title": "Tổ chức sự kiện dã ngoại, team building Đà Nẵng | WanderGo",
+   "meta": "Tổ chức sự kiện dã ngoại, team building, sinh nhật ngoài trời tại Đà Nẵng cho nhóm 10 – 50 người. Trọn gói thiết bị, setup và hỗ trợ tại chỗ.",
+   "h1": [
+    "Sự kiện dã ngoại"
+   ],
+   "canon": "https://wandergo.shop/danh-muc-san-pham/su-kien-da-ngoai/",
+   "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+   "internal": 43,
+   "external": 0
+  },
+  "https://wandergo.shop/author/admin/": {
+   "title": "admin - WanderGo",
+   "meta": null,
+   "h1": [
+    "Tên tác giả: admin"
+   ],
+   "canon": null,
+   "robots": "follow, noindex",
+   "internal": 134,
+   "external": 0
+  },
+  "https://wandergo.shop/tai-khoan/lost-password/": {
+   "title": "Tài khoản - WanderGo",
+   "meta": null,
+   "h1": [
+    "Quên mật khẩu"
+   ],
+   "canon": null,
+   "robots": "noindex, follow",
+   "internal": 38,
+   "external": 0
+  }
+ }
+}

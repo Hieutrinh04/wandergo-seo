@@ -1,0 +1,25 @@
+{
+ "title": "Thuê đồ cắm trại & tour dã ngoại Đà Nẵng giá rẻ | WanderGo",
+ "meta": "WanderGo cho thuê lều, bàn ghế, bếp nướng BBQ, combo picnic và tour cắm trại Sơn Trà, Đèo Hải Vân, Hồ Hòa Trung tại Đà Nẵng. Giao tận nơi, giá tốt.",
+ "h1": [
+  "Thuê đồ cắm trại & tour dã ngoại trọn gói tại Đà Nẵng"
+ ],
+ "imgs": 26,
+ "noalt": [],
+ "favicon": true,
+ "schema": [
+  "\"@type\":\"Place\"",
+  "\"@type\":\"PostalAddress\"",
+  "\"@type\":\"Organization\"",
+  "\"@type\":\"PostalAddress\"",
+  "\"@type\":\"ImageObject\"",
+  "\"@type\":\"ContactPoint\"",
+  "\"@type\":\"WebSite\"",
+  "\"@type\":\"SearchAction\"",
+  "\"@type\":\"ImageObject\"",
+  "\"@type\":\"WebPage\"",
+  "\"@type\":\"Person\"",
+  "\"@type\":\"ImageObject\"",
+  "\"@type\":\"Article\""
+ ]
+}

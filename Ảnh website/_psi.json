@@ -1,0 +1,54 @@
+{
+ "mobile": {
+  "gauges": [
+   "90",
+   "94",
+   "96",
+   "100"
+  ],
+  "metrics": [
+   [
+    "First Contentful Paint",
+    "2,0 giây"
+   ],
+   [
+    "Largest Contentful Paint",
+    "3,2 giây"
+   ],
+   [
+    "Total Blocking Time",
+    "10 mili"
+   ],
+   [
+    "Cumulative Layout Shift",
+    "0.012\nSpeed"
+   ]
+  ]
+ },
+ "desktop": {
+  "gauges": [
+   "98",
+   "94",
+   "96",
+   "100"
+  ],
+  "metrics": [
+   [
+    "First Contentful Paint",
+    "0,5 giây"
+   ],
+   [
+    "Largest Contentful Paint",
+    "0,8 giây"
+   ],
+   [
+    "Total Blocking Time",
+    "0 mili"
+   ],
+   [
+    "Cumulative Layout Shift",
+    "0.014\nSpeed"
+   ]
+  ]
+ }
+}
